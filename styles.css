@@ -2548,3 +2548,22 @@ blockquote { border-left: 4px solid var(--ulaval-yellow); padding-left: 1rem; co
   color: var(--muted);
   font-size: .85rem;
 }
+/* ============================================================
+   CALENDRIER (calendrier.qmd), repris de STT-4300
+   ============================================================ */
+:root {
+  --cal-exam: #dc2713;  /* libellés d'examen du calendrier (.cal-exam) */
+}
+.cal-exam { color: var(--cal-exam); }
+#quarto-document-content tr:has(.cal-off) td {
+  background: var(--soft);
+  color: var(--muted);
+}
+/* Ligne de la semaine de lecture fusionnée en une seule cellule (voir le
+   <script> de calendrier.qmd) : on la centre et on l'espace un peu plus. */
+.cal-off-banner {
+  text-align: center;
+  font-weight: 600;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}

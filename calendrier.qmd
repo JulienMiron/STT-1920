@@ -1,0 +1,79 @@
+---
+pagetitle: "Calendrier"
+---
+
+::: {.portal-hero}
+[STT-1920 — Méthodes statistiques]{.eyebrow}
+
+# Calendrier {.unnumbered}
+:::
+
+::: {.callout-warning}
+## La version Brio fait foi
+Ce calendrier est fourni à titre indicatif. Les dates officielles des
+évaluations sont celles qui se trouvent sur **Brio** : en cas de doute ou de
+différence entre les deux, c'est l'information sur **Brio** qui prévaut.
+:::
+
+::: {.callout-note}
+## Comment se déroule une séance
+- **Avant la séance** : environ une heure de lecture dans les
+  [notes de cours](notes/index.html). Les sections à lire sont indiquées
+  ci-dessous pour chaque séance. Les encadrés « Dans R » ne sont pas à lire.
+- **Première heure** : rappels sur la lecture, avec des exemples et des
+  questions en classe.
+- **Deuxième heure** : mise en application, en équipe (exercices ou autre
+  activité).
+:::
+
+| Semaine | Dates | Séance | Lecture à faire avant la séance | En classe |
+|:----:|-------|:---:|--------------------|---------------|
+| 1 | 11 au 15 janvier | 1 | [1.1 Introduction](notes/01-statistique-descriptive.html#introduction) ; [1.2 Population, échantillon et variable statistique](notes/01-statistique-descriptive.html#population-échantillon-et-variable-statistique) ; [1.3 L'histogramme](notes/01-statistique-descriptive.html#sec-histogramme) | Types de variables et histogramme ; construction et lecture d'histogrammes |
+|  |  | 2 | [1.4 La moyenne et l'écart-type](notes/01-statistique-descriptive.html#sec-moyenne) ; [1.5 Les quantiles](notes/01-statistique-descriptive.html#sec-quantiles) ; [1.6 Le diagramme en boîte](notes/01-statistique-descriptive.html#sec-boite) ; [1.7 Diagrammes en pointes de tarte et en bâtons](notes/01-statistique-descriptive.html#sec-tarte) ; [1.8 Les données bivariées](notes/01-statistique-descriptive.html#sec-bivariees) | Mesures de tendance centrale, de dispersion et de position ; comparer des groupes à l'aide de résumés et de graphiques |
+| 2 | 18 au 22 janvier | 3 | [2.1 Introduction](notes/02-probabilites.html#introduction) ; [2.2 Les principales propriétés des probabilités](notes/02-probabilites.html#sec-proprietes) ; [2.3 Notions d'analyse combinatoire](notes/02-probabilites.html#sec-combinatoire) | Événements, axiomes et dénombrement ; exercices de calcul de probabilités |
+|  |  | 4 | [2.4 Probabilité conditionnelle et indépendance](notes/02-probabilites.html) | Probabilité conditionnelle, indépendance et formule de Bayes ; application aux tests de dépistage |
+| 3 | 25 au 29 janvier | 5 | [2.5 Variables aléatoires et distributions](notes/02-probabilites.html) | Variables aléatoires, espérance et variance ; exercices sur des lois discrètes |
+|  |  | 6 | [2.6 Quelques lois de probabilité classiques](notes/02-probabilites.html) | Lois binomiale, de Poisson et normale ; calculs avec les tables |
+| 4 | 1er au 5 février | 7 | [2.7 Le cas multidimensionnel](notes/02-probabilites.html) | Combinaisons de variables aléatoires et loi de la moyenne ; expérience en classe sur le théorème central limite |
+|  |  | 8 | [3.1 Théorie générale de l'estimation](notes/03-un-echantillon.html) ; [3.2 L'estimation d'une moyenne](notes/03-un-echantillon.html) ; [3.3 L'estimation d'une variance](notes/03-un-echantillon.html) ; [3.4 L'estimation d'une proportion](notes/03-un-echantillon.html) | Estimateurs, biais et erreur type ; exercices d'estimation ponctuelle |
+| 5 | 8 au 12 février | 9 | [3.5 Intervalle de confiance pour une moyenne](notes/03-un-echantillon.html) ; [3.7 Intervalle de confiance pour une proportion](notes/03-un-echantillon.html) | Construction et interprétation d'un intervalle de confiance ; activité en équipe |
+|  |  | 10 | [3.6 Intervalle de confiance pour une variance](notes/03-un-echantillon.html) ; [3.8 Calcul de taille d'échantillon](notes/03-un-echantillon.html) | Intervalle pour une variance et taille d'échantillon ; exercices de planification |
+| 6 | 15 au 19 février | 11 | [3.9 Tests d'hypothèses : un exemple illustratif](notes/03-un-echantillon.html) ; [3.10 Tests d'hypothèses : théorie générale](notes/03-un-echantillon.html) | Logique d'un test, erreurs de type I et II, seuil observé ; activité en classe |
+|  |  | 12 | [3.11 Tests sur une moyenne](notes/03-un-echantillon.html) ; [3.12 Tests sur une variance](notes/03-un-echantillon.html) ; [3.13 Tests sur une proportion](notes/03-un-echantillon.html) | Tests à un échantillon et lien avec les intervalles de confiance ; exercices |
+| 7 | 22 au 26 février | 13 | [3.14 Graphe quantile-quantile et test de Shapiro et Wilk](notes/03-un-echantillon.html) | Vérification de la normalité ; lecture de graphes et de sorties |
+|  |  | 14 | Aucune nouvelle lecture : revoir les chapitres 1 à 3 | Révision des chapitres 1 à 3 |
+| [8]{.cal-off} | 1er au 5 mars | | | SEMAINE DE LECTURE |
+| 9 | 8 au 12 mars | — | — | [**EXAMEN 1**]{.cal-exam} (chapitres 1 à 3) |
+|  |  | 15 | [4.1 Introduction](notes/04-deux-echantillons.html) ; [4.5 Comparaison de deux moyennes : données appariées](notes/04-deux-echantillons.html) | Plans à deux échantillons et données appariées ; exercices |
+| 10 | 15 au 19 mars | 16 | [4.2 Comparaison de deux variances](notes/04-deux-echantillons.html) ; [4.3 Comparaison de deux moyennes : variances égales](notes/04-deux-echantillons.html) ; [4.4 Comparaison de deux moyennes : variances inégales](notes/04-deux-echantillons.html) | Comparaison de deux échantillons indépendants ; exercices |
+|  |  | 17 | [4.6 Comparaison de deux proportions](notes/04-deux-echantillons.html) ; [4.7 Le test de Wilcoxon-Mann-Whitney](notes/04-deux-echantillons.html) | Deux proportions et test non paramétrique ; exercices |
+| 11 | 22 au 26 mars | 18 | Sections [5.1 à 5.6](notes/05-anova.html) (modèle, estimation, test et table d'anova) | Analyse de la variance à un facteur ; exercices sur la table d'anova |
+|  |  | 19 | [5.7 Un autre exemple illustratif](notes/05-anova.html) ; [5.8 Inférence pour une combinaison linéaire des moyennes](notes/05-anova.html) ; [5.9 Description alternative du modèle d'anova](notes/05-anova.html) | Combinaisons linéaires et contrastes ; exercices |
+| 12 | 29 mars au 2 avril | 20 | [5.10 L'hypothèse d'homogénéité des variances](notes/05-anova.html) ; [5.11 L'hypothèse de normalité](notes/05-anova.html) ; [5.12 Transformation des données](notes/05-anova.html) ; [5.13 Le test de Kruskal et Wallis](notes/05-anova.html) | Vérification des postulats, transformations et solution non paramétrique ; exercices |
+|  |  | 21 | [5.14 L'anova à deux facteurs](notes/05-anova.html) | Analyse de la variance à deux facteurs et interaction ; exercices |
+| 13 | 5 au 9 avril | 22 | [6.1 Introduction](notes/06-regression.html) ; [6.2 Le modèle classique de régression linéaire simple](notes/06-regression.html) ; [6.3 Estimation des paramètres du modèle](notes/06-regression.html) | Modèle de régression et moindres carrés ; exercices |
+|  |  | 23 | Sections [6.4 à 6.8](notes/06-regression.html) (inférence, table d'anova et intervalle de prédiction) | Inférence sur la droite et prédiction ; exercices |
+| 14 | 12 au 16 avril | 24 | Sections [6.9 à 6.12](notes/06-regression.html) (corrélation, vérification des hypothèses, régression multiple) | Corrélation, coefficient de détermination et analyse des résidus ; exercices |
+|  |  | 25 | [7.1 Test d'adéquation pour une variable discrète](notes/07-khi-deux.html) ; [7.2 Test d'homogénéité de I populations](notes/07-khi-deux.html) | Tests du khi-deux d'adéquation et d'homogénéité ; exercices |
+| 15 | 19 au 23 avril | 26 | [7.3 Test d'indépendance de deux variables discrètes](notes/07-khi-deux.html) ; [7.4 Quelques remarques](notes/07-khi-deux.html) | Test du khi-deux d'indépendance ; exercices |
+|  |  | 27 | Aucune nouvelle lecture : revoir les chapitres 4 à 7 | Synthèse : choisir la bonne méthode ; révision |
+| 16 | 26 au 30 avril | — | — | [**EXAMEN 2**]{.cal-exam} (chapitres 4 à 7) |
+
+<script>
+// Pandoc ne génère pas de colspan pour les tableaux en pipes : on fusionne
+// la ligne de la semaine de lecture (repérée par .cal-off) en une seule
+// cellule pleine largeur après coup.
+(function () {
+  var marqueur = document.querySelector('#quarto-document-content .cal-off');
+  if (!marqueur) return;
+  var ligne = marqueur.closest('tr');
+  if (!ligne || ligne.children.length < 5) return;
+  var sujet = ligne.children[4].textContent.trim();
+  ligne.innerHTML = '';
+  var cellule = document.createElement('td');
+  cellule.className = 'cal-off cal-off-banner';
+  cellule.colSpan = 5;
+  cellule.textContent = sujet;
+  ligne.appendChild(cellule);
+})();
+</script>
