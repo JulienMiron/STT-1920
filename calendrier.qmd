@@ -19,7 +19,9 @@ différence entre les deux, c'est l'information sur **Brio** qui prévaut.
 ## Comment se déroule une séance
 - **Avant la séance** : environ une heure de lecture dans les
   [notes de cours](notes/index.html). Les sections à lire sont indiquées
-  ci-dessous pour chaque séance. Les encadrés « Dans R » ne sont pas à lire.
+  ci-dessous pour chaque séance, à partir de la séance 2. Les encadrés
+  « Dans R » ne sont pas à lire.
+- **Séance 1** : présentation du plan de cours ; aucune lecture préalable.
 - **Première heure** : rappels sur la lecture, avec des exemples et des
   questions en classe.
 - **Deuxième heure** : mise en application, en équipe (exercices ou autre
@@ -28,10 +30,10 @@ différence entre les deux, c'est l'information sur **Brio** qui prévaut.
 
 | Semaine | Dates | Séance | Lecture à faire avant la séance | En classe |
 |:----:|-------|:---:|--------------------|---------------|
-| 1 | 11 au 15 janvier | 1 | [1.1 Introduction](notes/01-statistique-descriptive.html#introduction) ; [1.2 Population, échantillon et variable statistique](notes/01-statistique-descriptive.html#population-échantillon-et-variable-statistique) ; [1.3 L'histogramme](notes/01-statistique-descriptive.html#sec-histogramme) | Types de variables et histogramme ; construction et lecture d'histogrammes |
-|  |  | 2 | [1.4 La moyenne et l'écart-type](notes/01-statistique-descriptive.html#sec-moyenne) ; [1.5 Les quantiles](notes/01-statistique-descriptive.html#sec-quantiles) ; [1.6 Le diagramme en boîte](notes/01-statistique-descriptive.html#sec-boite) ; [1.7 Diagrammes en pointes de tarte et en bâtons](notes/01-statistique-descriptive.html#sec-tarte) ; [1.8 Les données bivariées](notes/01-statistique-descriptive.html#sec-bivariees) | Mesures de tendance centrale, de dispersion et de position ; comparer des groupes à l'aide de résumés et de graphiques |
-| 2 | 18 au 22 janvier | 3 | [2.1 Introduction](notes/02-probabilites.html#introduction) ; [2.2 Les principales propriétés des probabilités](notes/02-probabilites.html#sec-proprietes) ; [2.3 Notions d'analyse combinatoire](notes/02-probabilites.html#sec-combinatoire) | Événements, axiomes et dénombrement ; exercices de calcul de probabilités |
-|  |  | 4 | [2.4 Probabilité conditionnelle et indépendance](notes/02-probabilites.html) | Probabilité conditionnelle, indépendance et formule de Bayes ; application aux tests de dépistage |
+| 1 | 11 au 15 janvier | 1 | Aucune lecture | Présentation du plan de cours et du fonctionnement des séances ; introduction à la statistique : population, échantillon et variables |
+|  |  | 2 | [1.1 Introduction](notes/01-statistique-descriptive.html#introduction) ; [1.2 Population, échantillon et variable statistique](notes/01-statistique-descriptive.html#population-échantillon-et-variable-statistique) ; [1.3 L'histogramme](notes/01-statistique-descriptive.html#sec-histogramme) ; [1.4 La moyenne et l'écart-type](notes/01-statistique-descriptive.html#sec-moyenne) ; [1.5 Les quantiles](notes/01-statistique-descriptive.html#sec-quantiles) | Histogramme, mesures de tendance centrale, de dispersion et de position ; exercices |
+| 2 | 18 au 22 janvier | 3 | [1.6 Le diagramme en boîte](notes/01-statistique-descriptive.html#sec-boite) ; [1.7 Diagrammes en pointes de tarte et en bâtons](notes/01-statistique-descriptive.html#sec-tarte) ; [1.8 Les données bivariées](notes/01-statistique-descriptive.html#sec-bivariees) ; [2.1 Introduction](notes/02-probabilites.html#introduction) ; [2.2 Les principales propriétés des probabilités](notes/02-probabilites.html#sec-proprietes) | Diagrammes et données bivariées ; événements et axiomes des probabilités ; exercices |
+|  |  | 4 | [2.3 Notions d'analyse combinatoire](notes/02-probabilites.html#sec-combinatoire) ; [2.4 Probabilité conditionnelle et indépendance](notes/02-probabilites.html) | Dénombrement, probabilité conditionnelle, indépendance et formule de Bayes ; exercices |
 | 3 | 25 au 29 janvier | 5 | [2.5 Variables aléatoires et distributions](notes/02-probabilites.html) | Variables aléatoires, espérance et variance ; exercices sur des lois discrètes |
 |  |  | 6 | [2.6 Quelques lois de probabilité classiques](notes/02-probabilites.html) | Lois binomiale, de Poisson et normale ; calculs avec les tables |
 | 4 | 1er au 5 février | 7 | [2.7 Le cas multidimensionnel](notes/02-probabilites.html) | Combinaisons de variables aléatoires et loi de la moyenne ; expérience en classe sur le théorème central limite |
