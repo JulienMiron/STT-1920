@@ -6,6 +6,7 @@ project:
   render:
     - index.qmd
     - diapos.qmd
+    - calendrier.qmd
   resources:
     - "diapos/Chapitre_*.pdf"      # PDF compilés par diapos/compiler.sh (voir le workflow)
 
@@ -26,6 +27,8 @@ website:
     left:
       - href: index.qmd
         text: Accueil
+      - href: calendrier.qmd
+        text: Calendrier
       - href: diapos.qmd
         text: Diapositives
       - href: notes/index.html
